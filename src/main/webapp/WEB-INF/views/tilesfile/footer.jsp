@@ -1,0 +1,1 @@
+<h1 style="background-color: blue; color: white; text-align: center">&copy; copyrights2026</h1>

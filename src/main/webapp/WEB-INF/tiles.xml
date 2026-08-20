@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+ 
+<!DOCTYPE tiles-definitions PUBLIC
+"-//Apache Software Foundation//DTD Tiles Configuration 3.0//EN"
+"http://tiles.apache.org/dtds/tiles-config_3_0.dtd">
+ 
+<tiles-definitions>
+ 
+    <definition name="base.layout"
+        template="/WEB-INF/views/tilesfile/layout.jsp">
+ 
+        <put-attribute name="title"
+            value="Apache Tiles Example"/>
+ 
+        <put-attribute name="header"
+            value="/WEB-INF/views/tilesfile/header.jsp"/>
+ 
+        <put-attribute name="menu"
+            value="/WEB-INF/views/tilesfile/menu.jsp"/>
+ 
+        <put-attribute name="body"
+            value="/WEB-INF/views/tilesfile/home.jsp"/>
+            
+        
+ 
+        <put-attribute name="footer"
+            value="/WEB-INF/views/tilesfile/footer.jsp"/>
+ 
+    </definition>
+    
+    <definition name="register" extends="base.layout">
+    	<put-attribute name="body"
+            value="/WEB-INF/views/tilesfile/register.jsp"/>
+    </definition>
+    
+    <definition name="about" extends="base.layout">
+    	<put-attribute name="body"
+            value="/WEB-INF/views/tilesfile/about.jsp"/>
+    </definition>
+    
+    <definition name="adminlogin" extends="base.layout">
+         <put-attribute name="body"
+            value="/WEB-INF/views/tilesfile/adminlogin.jsp"/>
+     </definition>
+     
+      <definition name="clientlogin" extends="base.layout">
+         <put-attribute name="body"
+            value="/WEB-INF/views/tilesfile/clientlogin.jsp"/>
+     </definition>
+     
+	<definition name="adminHomepage" extends="base.layout">
+	 
+	    <put-attribute name="menu"
+	        value="/WEB-INF/views/tilesfile/adminMenu.jsp"/>
+	 
+	    <put-attribute name="body"
+	        value="/WEB-INF/views/tilesfile/adminHomepage.jsp"/>
+	 
+	</definition>
+	 
+	<definition name="userDetails"
+	    extends="base.layout">
+	<put-attribute name="menu"
+	        value="/WEB-INF/views/tilesfile/adminMenu.jsp"/>
+	    <put-attribute name="body"
+	        value="/WEB-INF/views/tilesfile/userDetails.jsp"/>
+	 
+	</definition>
+    
+
+    <!-- - Client page Link code in Tiles file  -->
+	<definition name="clientHome"
+	    extends="base.layout">
+	 
+	    <put-attribute name="menu"
+	        value="/WEB-INF/views/tilesfile/clientMenu.jsp"/>
+	 
+	    <put-attribute name="body"
+	        value="/WEB-INF/views/tilesfile/clientHome.jsp"/>
+	 
+	</definition>
+ 
+      <definition name="otpPage" extends="base.layout">
+         <put-attribute name="body"
+            value="/WEB-INF/views/tilesfile/otpPage.jsp"/>
+     </definition>
+     
+     <definition name="viewDetails"
+            extends="base.layout">
+ 
+    <put-attribute name="menu"
+        value="/WEB-INF/views/tilesfile/clientMenu.jsp"/>
+ 
+    <put-attribute name="body"
+        value="/WEB-INF/views/tilesfile/viewDetails.jsp"/>
+ 
+	</definition>
+ 
+ 	<definition name="updateMobile"
+            extends="base.layout">
+ 
+    <put-attribute name="menu"
+        value="/WEB-INF/views/tilesfile/clientMenu.jsp"/>
+ 
+    <put-attribute name="body"
+        value="/WEB-INF/views/tilesfile/updateMobile.jsp"/>
+ 
+	</definition>
+ 
+ 
+ 
+</tiles-definitions>
+ 
